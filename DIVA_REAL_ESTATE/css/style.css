@@ -1,0 +1,1356 @@
+
+/* =====================================
+   1. GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF3F5;
+    color: #26383C;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+header {
+    background-color: #075765;
+    padding: 18px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h2 {
+    color: white;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav ul li a:hover {
+    color: #C7C7C4;
+}
+
+
+/* =====================================
+   3. HOME PAGE - HERO
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #DCECEF, #B7D5DA);
+    padding: 120px 30px;
+    text-align: center;
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #075765;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 19px;
+    color: #455A60;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #075765;
+    color: white;
+    padding: 15px 32px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #0B7180;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(7, 87, 101, 0.2);
+}
+
+
+/* =====================================
+   4. FEATURED PROPERTIES
+===================================== */
+
+.featured-properties {
+    padding: 70px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.featured-properties h2 {
+    color: #075765;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.featured-properties > p {
+    color: #455A60;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.property-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.property-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #DCECEF;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(7, 87, 101, 0.13);
+}
+
+.property-card h3 {
+    color: #075765;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.property-card p {
+    color: #455A60;
+    margin-bottom: 15px;
+}
+
+.property-card h4 {
+    color: #075765;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.property-card a {
+    display: inline-block;
+    background-color: #075765;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.property-card a:hover {
+    background-color: #0B7180;
+}
+
+
+/* =====================================
+   5. WHY CHOOSE US
+===================================== */
+
+.why-choose-us {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #EAF3F5;
+}
+
+.why-choose-us h2,
+.our-compounds h2,
+.booking-info h2 {
+    color: #075765;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.why-choose-us > p,
+.our-compounds > p,
+.booking-info > p {
+    color: #455A60;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    width: 300px;
+    padding: 35px 25px;
+    border-radius: 14px;
+    border-bottom: 4px solid #075765;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(7, 87, 101, 0.15);
+}
+
+.feature-card h3 {
+    color: #075765;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #455A60;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   6. OUR COMPOUNDS
+===================================== */
+
+.our-compounds {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.compounds-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.compound-card {
+    background-color: #EAF3F5;
+    width: 280px;
+    padding: 35px 25px;
+    border-radius: 14px;
+    border: 1px solid #DCECEF;
+    transition: 0.3s;
+}
+
+.compound-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(7, 87, 101, 0.12);
+}
+
+.compound-card h3 {
+    color: #075765;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.compound-card p {
+    color: #455A60;
+    min-height: 55px;
+    margin-bottom: 22px;
+}
+
+.compound-card a {
+    display: inline-block;
+    background-color: #075765;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.compound-card a:hover {
+    background-color: #0B7180;
+}
+
+
+/* =====================================
+   7. BOOKING INFORMATION
+===================================== */
+
+.booking-info {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #EAF3F5;
+}
+
+.booking-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.booking-step {
+    background-color: white;
+    width: 300px;
+    padding: 30px 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.booking-step:hover {
+    transform: translateY(-6px);
+}
+
+.booking-step h3 {
+    color: #075765;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.booking-step p {
+    color: #455A60;
+    line-height: 1.8;
+}
+
+.booking-info > p:last-child {
+    margin-top: 30px;
+    margin-bottom: 0;
+    font-size: 15px;
+    color: #075765;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   8. PROPERTY GALLERY
+===================================== */
+
+.property-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px 50px;
+}
+
+.property-gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.property-gallery img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   9. PROPERTY DETAILS
+===================================== */
+
+.property-details {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.property-details h1 {
+    color: #075765;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.property-details h2 {
+    color: #075765;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.property-details h3 {
+    color: #26383C;
+    margin: 25px 0 10px;
+}
+
+.property-details p {
+    color: #455A60;
+    margin-bottom: 15px;
+}
+
+.property-details ul {
+    padding-left: 25px;
+}
+
+.property-details li {
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   10. BOOKING CONTACT
+===================================== */
+
+.booking-contact {
+    text-align: center;
+    padding: 40px 20px;
+    margin: 30px auto;
+    background-color: #EAF3F5;
+    border-radius: 12px;
+}
+
+.booking-contact h2 {
+    color: #075765;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.booking-contact p {
+    color: #455A60;
+    margin-bottom: 25px;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-buttons a {
+    display: inline-block;
+    width: 250px;
+    max-width: 100%;
+    padding: 14px;
+    background-color: #075765;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-buttons a:hover {
+    background-color: #0B7180;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   11. FOOTER
+===================================== */
+
+.footer {
+    background-color: #075765;
+    color: white;
+    padding: 50px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer h2,
+.footer h3 {
+    margin-bottom: 15px;
+}
+
+.footer p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #C7C7C4;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+
+/* =====================================
+   12. PROPERTIES PAGE
+===================================== */
+
+.properties-hero {
+    background: linear-gradient(135deg, #DCECEF, #B7D5DA);
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.properties-hero h1 {
+    color: #075765;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.properties-hero p {
+    color: #455A60;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.compound-properties {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.compound-properties h2 {
+    color: #075765;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.compound-description {
+    color: #455A60;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   13. PROPERTY FILTER
+===================================== */
+
+.property-filter {
+    background-color: white;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.property-filter h2 {
+    color: #075765;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-container div {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 8px;
+}
+
+.filter-container label {
+    color: #26383C;
+    font-weight: bold;
+}
+
+.filter-container select {
+    width: 220px;
+    padding: 12px;
+    border: 1px solid #C7C7C4;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #EAF3F5;
+}
+
+.filter-container button {
+    padding: 13px 25px;
+    background-color: #075765;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-container button:hover {
+    background-color: #0B7180;
+}
+
+.search-results {
+    text-align: center;
+    color: #075765;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   14. ABOUT US PAGE
+===================================== */
+
+.about-hero {
+    background: linear-gradient(135deg, #DCECEF, #B7D5DA);
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.about-hero h1 {
+    color: #075765;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    color: #455A60;
+    font-size: 19px;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-content h2 {
+    color: #075765;
+    font-size: 27px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.about-content p {
+    color: #455A60;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   15. OUR SERVICES
+===================================== */
+
+.our-services {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.our-services h2 {
+    color: #075765;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    color: #455A60;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-card h3 {
+    color: #075765;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #455A60;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   16. BOOKING PROCESS
+===================================== */
+
+.booking-process {
+    background-color: white;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.booking-process h2 {
+    color: #075765;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.booking-process ol {
+    padding-left: 30px;
+    color: #26383C;
+    line-height: 2;
+}
+
+.booking-process ol > li {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.booking-process ul {
+    padding-left: 30px;
+    color: #455A60;
+}
+
+.booking-process ul li {
+    font-weight: normal;
+}
+
+
+/* =====================================
+   17. COMPARE PAGE
+===================================== */
+
+.compare-hero {
+    background: linear-gradient(135deg, #DCECEF, #B7D5DA);
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.compare-hero h1 {
+    color: #075765;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.compare-hero p {
+    color: #455A60;
+    font-size: 18px;
+}
+
+.comparison-section {
+    padding: 60px 30px;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.comparison-section h2 {
+    color: #075765;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.comparison-section p {
+    color: #455A60;
+    margin-bottom: 30px;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid #C7C7C4;
+    padding: 15px;
+    text-align: center;
+}
+
+.comparison-table th {
+    background-color: #075765;
+    color: white;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: #EAF3F5;
+}
+
+.comparison-table tr:hover {
+    background-color: #DCECEF;
+}
+
+.comparison-table th:hover {
+    background-color: #0B7180;
+}
+
+
+/* =====================================
+   18. CONTACT PAGE
+===================================== */
+
+.social-media {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.social-media h3 {
+    color: #075765;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.social-media a {
+    display: inline-block;
+    background-color: #075765;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    margin: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    background-color: #0B7180;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   19. BOOKING FORM
+===================================== */
+
+.booking-form-section {
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.booking-form-section h2 {
+    color: #075765;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.booking-form-section > p {
+    color: #455A60;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#booking-form label {
+    color: #26383C;
+    font-weight: bold;
+}
+
+#booking-form input:not([type="radio"]):not([type="checkbox"]),
+#booking-form select,
+#booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C7C7C4;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #EAF3F5;
+}
+
+#booking-form input[type="radio"],
+#booking-form input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+#booking-form textarea {
+    resize: vertical;
+}
+
+#booking-form button {
+    background-color: #075765;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+#booking-form button:hover {
+    background-color: #0B7180;
+}
+
+
+/* =====================================
+   20. BOOKING PROCESS RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+    .booking-process {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+}
+
+
+/* =====================================
+   21. RESPONSIVE DESIGN - TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 70px 20px;
+        min-height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .featured-properties,
+    .why-choose-us,
+    .our-compounds,
+    .booking-info,
+    .our-services {
+        padding: 50px 20px;
+    }
+
+    .property-filter {
+        margin: 25px 15px;
+        padding: 25px 15px;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-container select {
+        width: 100%;
+    }
+
+    .compound-properties {
+        padding: 40px 15px;
+    }
+
+    .about-content,
+    .booking-form-section {
+        margin: 30px 15px;
+        padding: 25px 18px;
+    }
+
+    .comparison-section {
+        padding: 40px 15px;
+    }
+
+    .footer {
+        padding: 35px 20px;
+    }
+
+    .property-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+
+    .feature-card,
+    .compound-card,
+    .booking-step {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+
+/* =====================================
+   22. RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+
+    nav h2 {
+        font-size: 21px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .featured-properties h2,
+    .why-choose-us h2,
+    .our-compounds h2,
+    .booking-info h2 {
+        font-size: 27px;
+    }
+
+    .property-gallery {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .property-card,
+    .service-card {
+        width: 100%;
+    }
+
+    .comparison-table {
+        min-width: 700px;
+    }
+
+    .booking-form-section h2 {
+        font-size: 25px;
+    }
+
+    .contact-buttons a {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+/* =====================================
+   DIVA SOCIAL MEDIA ICONS
+===================================== */
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.footer-social a {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+    background-color: white;
+    color: #075765;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer-social svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* Floating WhatsApp Button */
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background-color: #25D366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+    background-color: #128C7E;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.floating-whatsapp svg {
+    width: 27px;
+    height: 27px;
+}
+
+@media (max-width: 480px) {
+    .floating-whatsapp {
+        bottom: 15px;
+        right: 15px;
+        padding: 11px 15px;
+        font-size: 13px;
+    }
+}
+
+/* =====================================
+   CONTACT PAGE - LAYOUT FIX
+===================================== */
+
+.contact-hero {
+    background: linear-gradient(135deg, #DCECEF, #B7D5DA);
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.contact-hero h1 {
+    color: #075765;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-hero p {
+    color: #455A60;
+    font-size: 18px;
+}
+
+.contact-information {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px;
+}
+
+.contact-information > h2 {
+    color: #075765;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.contact-card,
+.social-media {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #DCECEF;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.contact-card h3,
+.social-media h3 {
+    color: #075765;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #455A60;
+    margin-bottom: 15px;
+}
+
+.contact-details .social-media {
+    text-align: left;
+    margin-top: 0;
+}
+
+.contact-information .footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.contact-information .footer-social a {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #075765;
+    color: white;
+    border: 1px solid #075765;
+    border-radius: 50%;
+}
+
+.contact-information .footer-social a:hover {
+    background-color: #0B7180;
+    transform: translateY(-4px);
+}
+
+.contact-information .footer-social svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* Contact page responsive layout */
+@media (max-width: 768px) {
+    .contact-information {
+        margin: 30px 15px;
+        padding: 20px 10px;
+    }
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+    .contact-hero h1 {
+        font-size: 30px;
+    }
+}
+/* Featured Property Images */
+.property-card .property-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 18px;
+}
+.developer-name {
+    color: #D6B96C;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.verified-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    margin-left: 4px;
+    background: #D6B96C;
+    color: #075765;
+    border-radius: 50%;
+    font-size: 11px;
+}
+
